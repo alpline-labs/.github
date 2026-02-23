@@ -58,7 +58,7 @@ We're targeting the **2026–27 ski season** for our initial launch, focused on 
 Alpline is built by skiers, for skiers. We believe the mountain experience deserves the same quality of navigation technology that every other outdoor activity already has.
 
 📍 United Kingdom
-🌐 [alpline.io](https://alpline.io)
+🌐 [getalpline.com](https://getalpline.com)
 
 ## Connect
 
